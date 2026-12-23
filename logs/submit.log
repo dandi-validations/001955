@@ -1,0 +1,242 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-23T14:46:11+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-23T14:46:11+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001955 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001955 --output ./derivatives bash './code/run.sh' '.' '001955' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001955/draft/dandiset.yaml?versionId=8qvm_NlqX_gnVeAaPbOa7TBoWBVcEOMq'"...
+2026-12-23T14:46:11+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001955 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-IV/sub-acute-IV_ses-Acute-IV-2024-03-16-18-54-31-experiment1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-IV/sub-acute-IV_ses-Acute-IV-2024-03-16-11-36-14-experiment5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-IV/sub-acute-IV_ses-Acute-IV-2024-03-16-11-36-14-experiment7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-IV/sub-acute-IV_ses-Acute-IV-2024-03-16-11-36-14-experiment4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-IV/sub-acute-IV_ses-Acute-IV-2024-03-16-11-36-14-experiment6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-VI/sub-acute-VI_ses-Acute-VI-2024-04-17-12-12-40-experiment4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-VI/sub-acute-VI_ses-Acute-VI-2024-04-17-12-12-40-experiment1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-V/sub-acute-V_ses-Acute-V-2024-04-16-14-03-16-experiment2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-VI/sub-acute-VI_ses-Acute-VI-2024-04-17-12-12-40-experiment3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-VII/sub-acute-VII_ses-Acute-VII-2024-04-18-11-07-59-experiment2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-VII/sub-acute-VII_ses-Acute-VII-2024-04-18-11-07-59-experiment3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-VII/sub-acute-VII_ses-Acute-VII-2024-04-18-11-07-59-experiment4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-VII/sub-acute-VII_ses-Acute-VII-2024-04-18-16-38-58-experiment1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-X/sub-acute-X_ses-Acute-X-2024-10-02-14-15-24-experiment2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-X/sub-acute-X_ses-Acute-X-2024-10-02-14-15-24-experiment1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-XI/sub-acute-XI_ses-Acute-XI-2025-03-03-11-42-55-experiment2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-XI/sub-acute-XI_ses-Acute-XI-2025-03-03-11-42-55-experiment3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-XI/sub-acute-XI_ses-Acute-XI-2025-03-03-11-42-55-experiment4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-X/sub-acute-X_ses-Acute-X-2024-10-02-14-15-24-experiment3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-XII/sub-acute-XII_ses-Acute-XII-2025-03-29-12-07-23-experiment1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-XI/sub-acute-XI_ses-Acute-XI-2025-03-03-11-42-55-experiment5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-XII/sub-acute-XII_ses-Acute-XII-2025-03-29-12-07-23-experiment2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-XII/sub-acute-XII_ses-Acute-XII-2025-03-29-12-07-23-experiment3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-XII/sub-acute-XII_ses-Acute-XII-2025-03-29-12-07-23-experiment4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-chronic-DAT-2598-H8/sub-chronic-DAT-2598-H8_ses-2024-04-09-12-54-53_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-chronic-DAT-2598-H8/sub-chronic-DAT-2598-H8_ses-2024-04-10-14-25-50_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-acute-XII/sub-acute-XII_ses-Acute-XII-2025-03-29-12-07-23-experiment5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-chronic-DAT-2598-H8/sub-chronic-DAT-2598-H8_ses-2024-04-11-13-30-20_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-chronic-DAT-2598-H8/sub-chronic-DAT-2598-H8_ses-2024-04-15-15-03-24_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-chronic-DAT-2680/sub-chronic-DAT-2680_ses-2024-10-22-11-48-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-chronic-DAT-2598-H8/sub-chronic-DAT-2598-H8_ses-2024-04-19-12-00-43_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-chronic-DAT-2749/sub-chronic-DAT-2749_ses-2025-02-04-13-21-53_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-chronic-DAT-2598-H8/sub-chronic-DAT-2598-H8_ses-2024-04-29-10-18-59_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-chronic-DAT-2677-H10/sub-chronic-DAT-2677-H10_ses-2024-06-10-17-34-18_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-control-1/sub-photometry-control-1_ses-animal1-5hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-control-1/sub-photometry-control-1_ses-animal1-Cont.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-control-2/sub-photometry-control-2_ses-animal2-10hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-control-1/sub-photometry-control-1_ses-animal1-10hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-control-1/sub-photometry-control-1_ses-animal1-20hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-control-2/sub-photometry-control-2_ses-animal2-20hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-control-2/sub-photometry-control-2_ses-animal2-5hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-control-2/sub-photometry-control-2_ses-animal2-Cont.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-control-3/sub-photometry-control-3_ses-animal3-10hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-control-3/sub-photometry-control-3_ses-animal3-20hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-control-3/sub-photometry-control-3_ses-animal3-5hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-control-3/sub-photometry-control-3_ses-animal3-Cont.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-1/sub-photometry-exp-1_ses-animal1-10hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-1/sub-photometry-exp-1_ses-animal1-20hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-1/sub-photometry-exp-1_ses-animal1-5hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-1/sub-photometry-exp-1_ses-animal1-Cont.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-2/sub-photometry-exp-2_ses-animal2-10hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-2/sub-photometry-exp-2_ses-animal2-20hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-2/sub-photometry-exp-2_ses-animal2-5hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-2/sub-photometry-exp-2_ses-animal2-Cont.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-3/sub-photometry-exp-3_ses-animal3-20hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-3/sub-photometry-exp-3_ses-animal3-10hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-3/sub-photometry-exp-3_ses-animal3-5hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-4/sub-photometry-exp-4_ses-animal4-10hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-3/sub-photometry-exp-3_ses-animal3-Cont.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-5/sub-photometry-exp-5_ses-animal5-10hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-4/sub-photometry-exp-4_ses-animal4-20hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-5/sub-photometry-exp-5_ses-animal5-20hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-4/sub-photometry-exp-4_ses-animal4-5hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-4/sub-photometry-exp-4_ses-animal4-Cont.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-5/sub-photometry-exp-5_ses-animal5-5hz.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001955/sub-photometry-exp-5/sub-photometry-exp-5_ses-animal5-Cont.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 66)
+Registered 66 of 66 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001955 (--missing-file-content=stream, -J 8) ===
+2026-12-23 14:46:20,131 [    INFO] Validating 66 files
+2026-12-23 14:46:37,798 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:46:39,403 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:46:41,495 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:46:41,889 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:46:42,595 [    INFO] [1/66] sub-acute-VI/sub-acute-VI_ses-Acute-VI-2024-04-17-12-12-40-experiment3_ecephys.nwb: 1 issue
+2026-12-23 14:46:44,435 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:46:44,488 [    INFO] [2/66] sub-acute-VI/sub-acute-VI_ses-Acute-VI-2024-04-17-12-12-40-experiment4_ecephys.nwb: 1 issue
+2026-12-23 14:46:46,890 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:46:47,737 [    INFO] [3/66] sub-acute-VII/sub-acute-VII_ses-Acute-VII-2024-04-18-11-07-59-experiment2_ecephys.nwb: 1 issue
+2026-12-23 14:46:48,257 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:46:48,731 [    INFO] [4/66] sub-acute-VI/sub-acute-VI_ses-Acute-VI-2024-04-17-12-12-40-experiment1_ecephys.nwb: 1 issue
+2026-12-23 14:46:49,182 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:46:53,255 [    INFO] [5/66] sub-acute-X/sub-acute-X_ses-Acute-X-2024-10-02-14-15-24-experiment2_ecephys.nwb: 1 issue
+2026-12-23 14:46:58,896 [    INFO] [6/66] sub-acute-V/sub-acute-V_ses-Acute-V-2024-04-16-14-03-16-experiment2_ecephys.nwb: 1 issue
+2026-12-23 14:46:59,166 [    INFO] [7/66] sub-acute-VII/sub-acute-VII_ses-Acute-VII-2024-04-18-11-07-59-experiment3_ecephys.nwb: 1 issue
+2026-12-23 14:47:00,559 [    INFO] [8/66] sub-acute-VII/sub-acute-VII_ses-Acute-VII-2024-04-18-11-07-59-experiment4_ecephys.nwb: 1 issue
+2026-12-23 14:47:00,887 [    INFO] [9/66] sub-acute-X/sub-acute-X_ses-Acute-X-2024-10-02-14-15-24-experiment3_ecephys.nwb: 1 issue
+2026-12-23 14:47:02,108 [    INFO] [10/66] sub-chronic-DAT-2680/sub-chronic-DAT-2680_ses-2024-10-22-11-48-12_ecephys.nwb: 1 issue
+2026-12-23 14:47:03,303 [    INFO] [11/66] sub-acute-X/sub-acute-X_ses-Acute-X-2024-10-02-14-15-24-experiment1_ecephys.nwb: 1 issue
+2026-12-23 14:47:05,041 [    INFO] [12/66] sub-acute-VII/sub-acute-VII_ses-Acute-VII-2024-04-18-16-38-58-experiment1_ecephys.nwb: 1 issue
+2026-12-23 14:47:07,777 [    INFO] [13/66] sub-photometry-exp-2/sub-photometry-exp-2_ses-animal2-20hz.nwb: OK
+2026-12-23 14:47:08,233 [    INFO] [14/66] sub-photometry-exp-2/sub-photometry-exp-2_ses-animal2-5hz.nwb: OK
+2026-12-23 14:47:10,068 [    INFO] [15/66] sub-photometry-exp-2/sub-photometry-exp-2_ses-animal2-10hz.nwb: 2 issues
+2026-12-23 14:47:11,178 [    INFO] [16/66] sub-photometry-exp-2/sub-photometry-exp-2_ses-animal2-Cont.nwb: 2 issues
+2026-12-23 14:47:12,647 [    INFO] [17/66] sub-photometry-exp-3/sub-photometry-exp-3_ses-animal3-5hz.nwb: 2 issues
+2026-12-23 14:47:12,751 [    INFO] [18/66] sub-photometry-exp-3/sub-photometry-exp-3_ses-animal3-10hz.nwb: 2 issues
+2026-12-23 14:47:15,390 [    INFO] [19/66] sub-photometry-exp-3/sub-photometry-exp-3_ses-animal3-20hz.nwb: OK
+2026-12-23 14:47:16,302 [    INFO] [20/66] sub-photometry-exp-3/sub-photometry-exp-3_ses-animal3-Cont.nwb: 2 issues
+2026-12-23 14:47:19,905 [    INFO] [21/66] sub-chronic-DAT-2749/sub-chronic-DAT-2749_ses-2025-02-04-13-21-53_ecephys.nwb: 1 issue
+2026-12-23 14:47:26,003 [    INFO] [22/66] sub-acute-XII/sub-acute-XII_ses-Acute-XII-2025-03-29-12-07-23-experiment4_ecephys.nwb: 1 issue
+2026-12-23 14:47:26,561 [    INFO] [23/66] sub-acute-XII/sub-acute-XII_ses-Acute-XII-2025-03-29-12-07-23-experiment5_ecephys.nwb: 1 issue
+2026-12-23 14:47:26,708 [    INFO] [24/66] sub-acute-XII/sub-acute-XII_ses-Acute-XII-2025-03-29-12-07-23-experiment3_ecephys.nwb: 1 issue
+2026-12-23 14:47:27,779 [    INFO] [25/66] sub-acute-XII/sub-acute-XII_ses-Acute-XII-2025-03-29-12-07-23-experiment2_ecephys.nwb: 1 issue
+2026-12-23 14:47:33,863 [    INFO] [26/66] sub-photometry-exp-1/sub-photometry-exp-1_ses-animal1-5hz.nwb: 2 issues
+2026-12-23 14:47:35,389 [    INFO] [27/66] sub-acute-XII/sub-acute-XII_ses-Acute-XII-2025-03-29-12-07-23-experiment1_ecephys.nwb: 1 issue
+2026-12-23 14:47:38,535 [    INFO] [28/66] sub-photometry-exp-1/sub-photometry-exp-1_ses-animal1-20hz.nwb: 2 issues
+2026-12-23 14:47:39,277 [    INFO] [29/66] sub-acute-IV/sub-acute-IV_ses-Acute-IV-2024-03-16-11-36-14-experiment6_ecephys.nwb: 1 issue
+2026-12-23 14:47:39,518 [    INFO] [30/66] sub-acute-IV/sub-acute-IV_ses-Acute-IV-2024-03-16-11-36-14-experiment7_ecephys.nwb: 1 issue
+2026-12-23 14:47:39,531 [    INFO] [31/66] sub-acute-IV/sub-acute-IV_ses-Acute-IV-2024-03-16-18-54-31-experiment1_ecephys.nwb: 1 issue
+2026-12-23 14:47:39,818 [    INFO] [32/66] sub-acute-IV/sub-acute-IV_ses-Acute-IV-2024-03-16-11-36-14-experiment4_ecephys.nwb: 1 issue
+2026-12-23 14:47:41,145 [    INFO] [33/66] sub-photometry-exp-1/sub-photometry-exp-1_ses-animal1-10hz.nwb: 2 issues
+2026-12-23 14:47:42,716 [    INFO] [34/66] sub-photometry-exp-1/sub-photometry-exp-1_ses-animal1-Cont.nwb: 2 issues
+2026-12-23 14:47:44,287 [    INFO] [35/66] sub-acute-IV/sub-acute-IV_ses-Acute-IV-2024-03-16-11-36-14-experiment5_ecephys.nwb: 1 issue
+2026-12-23 14:47:47,661 [    INFO] [36/66] sub-photometry-exp-4/sub-photometry-exp-4_ses-animal4-5hz.nwb: 2 issues
+2026-12-23 14:47:48,350 [    INFO] [37/66] sub-photometry-exp-4/sub-photometry-exp-4_ses-animal4-Cont.nwb: 2 issues
+2026-12-23 14:47:49,881 [    INFO] [38/66] sub-photometry-exp-4/sub-photometry-exp-4_ses-animal4-10hz.nwb: 2 issues
+2026-12-23 14:47:51,452 [    INFO] [39/66] sub-photometry-exp-5/sub-photometry-exp-5_ses-animal5-Cont.nwb: 2 issues
+2026-12-23 14:47:51,650 [    INFO] [40/66] sub-photometry-exp-5/sub-photometry-exp-5_ses-animal5-20hz.nwb: 2 issues
+2026-12-23 14:47:51,793 [    INFO] [41/66] sub-photometry-exp-5/sub-photometry-exp-5_ses-animal5-10hz.nwb: OK
+2026-12-23 14:47:52,155 [    INFO] [42/66] sub-photometry-exp-5/sub-photometry-exp-5_ses-animal5-5hz.nwb: OK
+2026-12-23 14:47:54,323 [    INFO] [43/66] sub-photometry-exp-4/sub-photometry-exp-4_ses-animal4-20hz.nwb: 2 issues
+2026-12-23 14:47:55,424 [    INFO] [44/66] sub-photometry-control-2/sub-photometry-control-2_ses-animal2-10hz.nwb: 2 issues
+2026-12-23 14:47:55,819 [    INFO] [45/66] sub-photometry-control-2/sub-photometry-control-2_ses-animal2-20hz.nwb: 2 issues
+2026-12-23 14:47:58,184 [    INFO] [46/66] sub-photometry-control-2/sub-photometry-control-2_ses-animal2-Cont.nwb: 2 issues
+2026-12-23 14:48:00,192 [    INFO] [47/66] sub-photometry-control-2/sub-photometry-control-2_ses-animal2-5hz.nwb: 2 issues
+2026-12-23 14:48:01,288 [    INFO] [48/66] sub-photometry-control-1/sub-photometry-control-1_ses-animal1-10hz.nwb: OK
+2026-12-23 14:48:02,365 [    INFO] [49/66] sub-photometry-control-1/sub-photometry-control-1_ses-animal1-Cont.nwb: 2 issues
+2026-12-23 14:48:02,506 [    INFO] [50/66] sub-photometry-control-1/sub-photometry-control-1_ses-animal1-20hz.nwb: 2 issues
+2026-12-23 14:48:03,007 [    INFO] [51/66] sub-photometry-control-1/sub-photometry-control-1_ses-animal1-5hz.nwb: 2 issues
+2026-12-23 14:48:04,743 [    INFO] [52/66] sub-chronic-DAT-2598-H8/sub-chronic-DAT-2598-H8_ses-2024-04-10-14-25-50_ecephys.nwb: 1 issue
+2026-12-23 14:48:13,281 [    INFO] [53/66] sub-chronic-DAT-2598-H8/sub-chronic-DAT-2598-H8_ses-2024-04-11-13-30-20_ecephys.nwb: 1 issue
+2026-12-23 14:48:17,903 [    INFO] [54/66] sub-chronic-DAT-2598-H8/sub-chronic-DAT-2598-H8_ses-2024-04-09-12-54-53_ecephys.nwb: 1 issue
+2026-12-23 14:48:21,122 [    INFO] [55/66] sub-acute-XI/sub-acute-XI_ses-Acute-XI-2025-03-03-11-42-55-experiment4_ecephys.nwb: 1 issue
+2026-12-23 14:48:21,277 [    INFO] [56/66] sub-acute-XI/sub-acute-XI_ses-Acute-XI-2025-03-03-11-42-55-experiment2_ecephys.nwb: 1 issue
+2026-12-23 14:48:21,688 [    INFO] [57/66] sub-chronic-DAT-2598-H8/sub-chronic-DAT-2598-H8_ses-2024-04-15-15-03-24_ecephys.nwb: 1 issue
+2026-12-23 14:48:24,261 [    INFO] [58/66] sub-chronic-DAT-2598-H8/sub-chronic-DAT-2598-H8_ses-2024-04-19-12-00-43_ecephys.nwb: 1 issue
+2026-12-23 14:48:31,191 [    INFO] [59/66] sub-acute-XI/sub-acute-XI_ses-Acute-XI-2025-03-03-11-42-55-experiment5_ecephys.nwb: 1 issue
+2026-12-23 14:48:31,348 [    INFO] [60/66] sub-photometry-control-3/sub-photometry-control-3_ses-animal3-Cont.nwb: OK
+2026-12-23 14:48:32,293 [    INFO] [61/66] sub-photometry-control-3/sub-photometry-control-3_ses-animal3-20hz.nwb: OK
+2026-12-23 14:48:32,698 [    INFO] [62/66] sub-photometry-control-3/sub-photometry-control-3_ses-animal3-10hz.nwb: 2 issues
+2026-12-23 14:48:35,776 [    INFO] [63/66] sub-acute-XI/sub-acute-XI_ses-Acute-XI-2025-03-03-11-42-55-experiment3_ecephys.nwb: 1 issue
+2026-12-23 14:48:35,935 [    INFO] [64/66] sub-chronic-DAT-2598-H8/sub-chronic-DAT-2598-H8_ses-2024-04-29-10-18-59_ecephys.nwb: 1 issue
+2026-12-23 14:48:36,594 [    INFO] [65/66] sub-chronic-DAT-2677-H10/sub-chronic-DAT-2677-H10_ses-2024-06-10-17-34-18_ecephys.nwb: 1 issue
+2026-12-23 14:48:42,793 [    INFO] [66/66] sub-photometry-control-3/sub-photometry-control-3_ses-animal3-5hz.nwb: 2 issues
+2026-12-23 14:48:44,028 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 148
+By severity:
+  WARNING: 82
+  INFO: 66
+By validator:
+  nwbinspector: 82
+  dandi: 66
+By standard:
+  N/A: 82
+  DANDI-LAYOUT: 66
+2026-12-23 14:48:44,029 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.46.17Z-4341.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-23 14:48:44,826 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.48.44Z-20356.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001955/001955/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001955/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-23T14:48:47+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001955 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001955 --output ./derivatives bash './code/run.sh' '.' '001955' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001955/draft/dandiset.yaml?versionId=8qvm_NlqX_gnVeAaPbOa7TBoWBVcEOMq'
+Log files location: ./logs/duct_
+Wall Clock Time: 156.004 sec
+Memory Peak Usage (RSS): 3.1 GB
+Memory Average Usage (RSS): 2.3 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 95.3 GB
+Memory Peak Percentage: 17.70%
+Memory Average Percentage: 13.32%
+CPU Peak Usage: 489.00%
+Average CPU Usage: 154.33%
+
